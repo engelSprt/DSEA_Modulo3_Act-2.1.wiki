@@ -4,7 +4,7 @@
 implementar un programa en C que mediante paralización, dadas como mínimo 20 imágenes en formato "bmp", las voltee y aplique escala de grises.
 
 
-## **Solución: ** 
+## **Solución:** 
 
 Se creó una función llamada _procesar imagen_ que como sus nombre lo indica es la que hace todo el procesamiento de la imagen. Esta función extrae las información de la imagen, copia la imagen a un arreglo temporal, el cual nos sirve para poder hacer todo el procesamiento a la imagen (aplicarle la escala de grises y posteriormente voltearla). Todos estos procesos se buscan optimizar mediante paralelización, la cual es a nivel de tareas. 
 ```c
